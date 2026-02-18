@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Notifications.Console/Notifications.Console.csproj" />
+  <Project Path="Notifications.Tests/Notifications.Tests.csproj" />
+</Solution>
